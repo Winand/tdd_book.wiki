@@ -1,0 +1,15 @@
+A VDS server is required to deploy this project, but for educational purposes I need an inexpensive option.
+
+As of october 2020 I could find several VDS providers which offer promo plans within Russian internet segment. All prices are per month.
+* timeweb [EasyOne](https://timeweb.com/ru/services/vds/) (45 RUR) - 1x2.4 GHz CPU, 0.5 Gb RAM, 5 Gb SSD, 5 Mbps
+* JustHost [Промо](https://justhost.ru/vps_service/tariffs/) (40 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb SAS+SSD, 10 Mbps
+* towwwer [Starter](https://towwwer.host/?p=24) (50 RUR) - 1x2.8 GHz CPU, 0.5 Gb RAM, 7 Gb SSD, 1 Gbps
+* FirstByte [MSK-KVM-SSD-START](https://firstbyte.ru/vps-vds/kvm-ssd/) (55 RUR) - 1x2.3 GHz CPU, 0.5 Gb RAM, 7 Gb SSD, 100 Mbps
+* AlienVDS (Warsaw)
+  * [OpenVZ Micro](https://alienvds.com/tariffs.html) (0.7 USD) - 1x1.0 Ghz, 384 Mb RAM, 3 Gb SSD, 20 Mbps
+  * [OpenVZ Меркурий SSD](https://alienvds.com/tariffs.html) (1 USD) - 1x1.2 Ghz, 0.5 Gb RAM, 5 Gb SSD, 100 Mbps
+* Inoventica
+  * [LUNA PROMO](https://invs.ru/servers/vps-linux-servers/) (44 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb
+  * [SOL](https://invs.ru/servers/vps-linux-servers/) (49 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb
+
+I've only tried _timeweb_ because it was the first one which I've found.
