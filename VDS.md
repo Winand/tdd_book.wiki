@@ -1,6 +1,6 @@
 A VDS server is required to deploy this project, but for educational purposes I need an inexpensive option.
 
-As of october 2020 I could find several VDS providers which offer promo plans within Russian internet segment. All prices are per month.
+As of october 2020 I could find several VDS providers within Russian internet segment which offer promo plans. All prices are per month.
 * timeweb [EasyOne](https://timeweb.com/ru/services/vds/) (45 RUR) - 1x2.4 GHz CPU, 0.5 Gb RAM, 5 Gb SSD, 5 Mbps
 * JustHost [Промо](https://justhost.ru/vps_service/tariffs/) (40 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb SAS+SSD, 10 Mbps
 * towwwer [Starter](https://towwwer.host/?p=24) (50 RUR) - 1x2.8 GHz CPU, 0.5 Gb RAM, 7 Gb SSD, 1 Gbps
