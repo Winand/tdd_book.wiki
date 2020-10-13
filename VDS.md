@@ -11,5 +11,6 @@ As of october 2020 I could find several VDS providers within Russian internet se
 * Inoventica
   * [LUNA PROMO](https://invs.ru/servers/vps-linux-servers/) (44 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb
   * [SOL](https://invs.ru/servers/vps-linux-servers/) (49 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb
+* [More options](https://vds.menu/index.php?minimal_rental_period=1&sorting=0&sort_by=0)
 
-I've only tried _timeweb_ because it was the first one which I've found.
+I've only tried _timeweb_ because it was the first one which I've found. _towwwer_ may be a better option because it gives 7 Gb SSD / 1 Gbps.
