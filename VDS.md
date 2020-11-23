@@ -9,8 +9,8 @@ As of october 2020 I could find several VDS providers within Russian internet se
   * [OpenVZ Micro](https://alienvds.com/tariffs.html) (0.7 USD) - 1x1.0 Ghz, 384 Mb RAM, 3 Gb SSD, 20 Mbps
   * [OpenVZ Меркурий SSD](https://alienvds.com/tariffs.html) (1 USD) - 1x1.2 Ghz, 0.5 Gb RAM, 5 Gb SSD, 100 Mbps
 * Inoventica
-  * [LUNA PROMO](https://invs.ru/servers/vps-linux-servers/) (44 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb
-  * [SOL](https://invs.ru/servers/vps-linux-servers/) (49 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb
+  * [LUNA PROMO](https://invs.ru/servers/vps-linux-servers/) (~~44~~ 59 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb
+  * [SOL](https://invs.ru/servers/vps-linux-servers/) (49 RUR) - 1x CPU, 0.5 Gb RAM, 5 Gb, _IPv6 only_
 * [More options](https://vds.menu/index.php?minimal_rental_period=1&sorting=0&sort_by=0)
 
 I've only tried _timeweb_ because it was the first one which I've found. And I like its dashboard. _JustHost_ or _FirstByte_ may be better options because of bandwidth/disk size.
